@@ -59,7 +59,7 @@ class _SignUpScreenState extends State<SignUpScreen> {
       if (!mounted) return;
       if (res.session == null) {
         // The project requires email confirmation before a session exists.
-        showSnack(context, 'Check your email to confirm your account, then sign in.');
+        showSnack(context, 'Check your email to confirm your account, then sign in. If it is not in your main inbox, check your Spam or Junk folder.');
         Navigator.of(context).popUntil((r) => r.isFirst);
       } else {
         Navigator.of(context).popUntil((r) => r.isFirst);

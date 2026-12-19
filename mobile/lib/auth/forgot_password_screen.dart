@@ -94,7 +94,7 @@ class _ForgotPasswordScreenState extends State<ForgotPasswordScreen> {
         // The wording does not confirm whether the address has an account, so it cannot be used to probe for users.
         Text(
           'If there is an account for $_sentTo, a reset link is on its way. Open it on this phone to choose a new password. '
-          'The link works once and expires after an hour.',
+          'The link works once and expires after an hour. If it is not in your main inbox, please check your Spam or Junk folder.',
           textAlign: TextAlign.center,
           style: const TextStyle(color: AppColors.muted, height: 1.4),
         ),
